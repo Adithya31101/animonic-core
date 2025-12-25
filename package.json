@@ -1,0 +1,42 @@
+{
+	"name": "animonic-core",
+	"version": "0.0.1",
+	"description": "Core runtime engine for Animonic: a programmable animation framework.",
+	"type": "module",
+	"main": "./dist/animonic-core.cjs.js",
+	"module": "./dist/animonic-core.es.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/animonic-core.es.js",
+			"require": "./dist/animonic-core.cjs.js"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"dev": "vite",
+		"test": "vitest",
+		"build": "tsc && vite build",
+		"build:grammar": "nearleyc src/core/grammar/animonic_grammar.ne -o src/core/grammar/animonic_grammar.js",
+		"preview": "vite preview"
+	},
+	"author": "adithya31101",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^22.15.2",
+		"gsap": "^3.12.7",
+		"nearley": "^2.20.1",
+		"typescript": "~5.7.2",
+		"vite": "^6.3.1",
+		"vitest": "^3.1.2",
+		"zod": "^3.24.3"
+	},
+	"peerDependencies": {
+		"gsap": "^3.12.7",
+		"nearley": "^2.20.1",
+		"zod": "^3.24.3"
+	}
+}
